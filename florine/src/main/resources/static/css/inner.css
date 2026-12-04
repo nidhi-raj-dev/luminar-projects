@@ -1,0 +1,118 @@
+/* plain cream page for all pages except index */
+html {
+	background-color: #F6F1E6;       /* Dawn Petal */
+	border-top: 8px solid #E78FAF;   /* thin pink line at the top */
+}
+
+body {
+	max-width: 900px;
+	margin: 0 auto;
+	padding: 30px 20px;
+	font-family: Georgia, "Times New Roman", serif;
+	color: #4a4a3a;
+}
+
+/* page title like FLOWERS, BILL-HISTORY */
+h2 {
+	margin-top: 0;
+	font-weight: normal;
+	letter-spacing: 3px;
+	color: #b5486f;
+}
+
+/* tables */
+table {
+	width: 100%;
+	border-collapse: collapse;       /* no gap between cells */
+	border: none;                    /* removes the dark outside line from border="1" */
+	background-color: #ffffff;
+}
+
+th, td {
+	border: none;                    /* removes the old border="1" lines */
+	padding: 12px 14px;
+	text-align: left;
+}
+
+th {
+	background-color: #E78FAF;       /* Blossom Pink */
+	color: #ffffff;
+}
+
+td {
+	border-bottom: 1px solid #F2C1D6;
+}
+
+/* links inside tables look like small buttons (Edit, Delete, View Bill) */
+td a {
+	display: inline-block;
+	padding: 5px 14px;
+	margin: 2px;
+	border-radius: 20px;
+	background-color: #C6D67A;       /* Spring Leaf */
+	color: #4a4a3a;
+	text-decoration: none;
+	font-size: 15px;
+}
+
+td a:hover {
+	background-color: #F4D56B;       /* Sunlit Honey */
+}
+
+td a[href*="delete"] {
+	background-color: #F4A77C;       /* Coral Bloom for Delete */
+}
+
+/* other links (Go to Dashboard, Add New Bill ...) */
+a {
+	color: #b5486f;
+	text-decoration: none;
+	line-height: 2;
+}
+
+a:hover {
+	text-decoration: underline;
+}
+
+/* buttons */
+button, input[type=submit] {
+	background-color: #E78FAF;
+	color: #ffffff;
+	border: none;
+	padding: 10px 24px;
+	border-radius: 22px;
+	font-size: 16px;
+	font-family: inherit;
+	cursor: pointer;
+	margin: 6px 0;
+}
+
+button:hover, input[type=submit]:hover {
+	background-color: #d9739a;
+}
+
+/* text boxes, number boxes, date boxes, dropdowns */
+input[type=text], input[type=number], input[type=date], select {
+	padding: 9px 12px;
+	border: 2px solid #F2C1D6;
+	border-radius: 12px;
+	font-size: 16px;
+	font-family: inherit;
+	background-color: #ffffff;
+	margin: 6px 0;
+}
+
+input:focus, select:focus {
+	outline: none;
+	border-color: #E78FAF;
+}
+
+/* on the add/edit/update forms, put each box on its own line below its label */
+form#customer input[type=text],
+form#flower input[type=text],
+form#flower input[type=number],
+form#flower input[type=date] {
+	display: block;
+	width: 280px;
+	margin-bottom: 14px;
+}

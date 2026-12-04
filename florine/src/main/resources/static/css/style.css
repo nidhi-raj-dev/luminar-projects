@@ -1,0 +1,68 @@
+/* the whole page background */
+body {
+	margin: 0;
+	min-height: 100vh;
+	background-image: url("../images/spring-breeze.jpg");
+	background-size: cover;          /* picture fills the whole screen */
+	background-position: center;
+	background-attachment: fixed;    /* picture stays still when you scroll */
+	font-family: Georgia, "Times New Roman", serif;
+	color: #4a4a3a;
+}
+
+/* the box in the middle that holds everything */
+.page {
+	max-width: 900px;
+	margin: 0 auto;                  /* puts the box in the centre */
+	padding: 60px 20px;
+	text-align: center;
+}
+
+/* the big "Florine" title */
+.page h1 {
+	font-size: 72px;
+	font-weight: normal;
+	letter-spacing: 6px;             /* space between letters */
+	color: #F6F1E6;
+	text-shadow: 0 3px 12px rgba(0, 0, 0, 0.45);   /* soft shadow so it can be read */
+	margin-bottom: 50px;
+}
+
+/* the row of cards: 3 fit on the first line, the other 2 go to the next line */
+.menu {
+	display: flex;
+	flex-wrap: wrap;                 /* cards move to the next line when there is no space */
+	justify-content: center;         /* the 2 cards at the bottom stay in the middle */
+	gap: 25px;                       /* space between cards */
+}
+
+/* each big button */
+.card {
+	width: 260px;
+	padding: 35px 10px;
+	border-radius: 28px;             /* round corners */
+	text-decoration: none;           /* removes the link underline */
+	color: #4a4a3a;
+	font-size: 24px;
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+	transition: transform 0.2s;      /* makes the hover move smooth */
+}
+
+/* when the mouse is on a card, it moves up a little */
+.card:hover {
+	transform: translateY(-8px);
+}
+
+/* the big icon inside each card */
+.card .icon {
+	display: block;                  /* icon on its own line, text below it */
+	font-size: 70px;
+	margin-bottom: 12px;
+}
+
+/* a different colour for each card (1st to 5th) */
+.card:nth-child(1) { background-color: rgba(231, 143, 175, 0.85); }
+.card:nth-child(2) { background-color: rgba(244, 167, 124, 0.85); }
+.card:nth-child(3) { background-color: rgba(198, 214, 122, 0.85); }
+.card:nth-child(4) { background-color: rgba(244, 213, 107, 0.85); }
+.card:nth-child(5) { background-color: rgba(242, 193, 214, 0.85); }
